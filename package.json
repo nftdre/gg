@@ -1,0 +1,25 @@
+{
+  "name": "polymarket-copy-trading-bot",
+  "version": "1.0.0",
+  "description": "High-speed Polymarket copy trading bot",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@polymarket/clob-client": "^5.8.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^5.7.2",
+    "node-fetch": "^2.7.0",
+    "ws": "^8.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.7",
+    "@types/node-fetch": "^2.6.11",
+    "@types/ws": "^8.5.10",
+    "tsx": "^4.7.3",
+    "typescript": "^5.4.5"
+  }
+}
